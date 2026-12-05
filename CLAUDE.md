@@ -15,6 +15,7 @@ real store is built. Plain HTML/CSS/JS — no framework, no build step, no backe
 - `assets/css/style.css` — all styling (single shared stylesheet, bold dark gym/supplement theme)
 - `assets/js/main.js` — mobile nav toggle, newsletter form and contact form handlers (client-side only, no backend — they just show a confirmation message)
 - `CNAME` — required by GitHub Pages for the custom domain; contains `deadseriousnutrition.com`
+- `qr-worker/` — separate Cloudflare Worker (`dsn-qr`) serving dynamic QR codes at https://go.deadseriousnutrition.com. Printed codes encode `go.deadseriousnutrition.com/<code>`; destinations live in `qr-worker/codes.json`. Change one by editing that file and running `npm run deploy` from `qr-worker/` (tests run first). Never rename/delete a code or change the `go` route once codes are printed. Not part of the static site. See `qr-worker/README.md`.
 
 Pages were generated from a one-off Python script (not checked into the repo) that templated a
 shared header/footer across all pages for consistency. There's no build step to re-run it —

@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dsn-qr",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-04",
+  // Printed QR codes encode https://go.deadseriousnutrition.com/<code>. This hostname is
+  // permanent: once codes are printed, never remove or change this route.
+  "routes": [{ "pattern": "go.deadseriousnutrition.com", "custom_domain": true }],
+  "workers_dev": true,
+  "vars": {
+    // Base of the short links encoded in QR codes.
+    "SHORT_BASE": "https://go.deadseriousnutrition.com",
+    // Where "/" and unknown codes redirect to.
+    "SITE_URL": "https://deadseriousnutrition.com/"
+  },
+  // Scan counts. Query with `npm run stats`.
+  "analytics_engine_datasets": [{ "binding": "SCANS", "dataset": "dsn_qr_scans" }]
+}
