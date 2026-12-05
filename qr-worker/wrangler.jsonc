@@ -6,7 +6,9 @@
   // Printed QR codes encode https://go.deadseriousnutrition.com/<code>. This hostname is
   // permanent: once codes are printed, never remove or change this route.
   "routes": [{ "pattern": "go.deadseriousnutrition.com", "custom_domain": true }],
-  "workers_dev": true,
+  // Only served on go.deadseriousnutrition.com: no *.workers.dev address or preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
   "vars": {
     // Base of the short links encoded in QR codes.
     "SHORT_BASE": "https://go.deadseriousnutrition.com",
