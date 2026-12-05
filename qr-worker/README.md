@@ -59,7 +59,7 @@ with permission **Account → Account Analytics → Read**. What visitors do aft
 
 ```bash
 npm install
-npm test          # validate codes.json + unit tests
+npm test          # validate codes.json, unit tests, and decode every QR image like a phone would
 npm run dev       # local preview (add -- --port N if 8787 is taken)
 npm run deploy    # test, then deploy to Cloudflare (needs `npx wrangler login`)
 npm run stats     # scan counts (see above)
