@@ -50,7 +50,7 @@ The Worker records the scan in Workers Analytics Engine and 302-redirects to the
 from `codes.json`, adding `utm_source=qr&utm_medium=print&utm_campaign=<code>` for Shopify analytics.
 
 **Files**
-- `codes.json` — the config: `{ "<code>": "<destination URL>" }`. Current codes: `box` → `/pages/ambassador` (product packaging), `flyer` → `/collections/all`.
+- `codes.json` — the config: `{ "<code>": "<destination URL>" }`. Current codes: `box` → `/pages/box` (product packaging), `flyer` → `/collections/all`.
 - `src/index.js` — router (`/<code>` redirect, `/qr` page, `/qr/<code>.svg` image, `/` and unknown → site homepage, `robots.txt` disallow all)
 - `src/codes.js` — `codes.json` validation, UTM redirect building, bot/device classification
 - `src/qr.js` — SVG rendering via `qrcode-svg` (black on white, ECL M, 4-module quiet zone)

@@ -20,7 +20,7 @@ Codes and their destinations live in [`codes.json`](codes.json):
 
 ```json
 {
-  "box": "https://deadseriousnutrition.com/pages/ambassador"
+  "box": "https://deadseriousnutrition.com/pages/box"
 }
 ```
 
